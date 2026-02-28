@@ -80,3 +80,16 @@ python -m trading.executor --mode live
 # 运行测试
 pytest tests/ -v
 ```
+
+## 开发日志
+
+### 2024-02-28
+- **功能**: 实现资金费率获取模块 (funding_rate.py)
+- **分支**: feature/funding-rate-fetcher
+- **变更**:
+  - 支持币安、OKX、Bybit 多交易所
+  - 实现高费率筛选功能（套利机会识别）
+  - 添加完整单元测试
+  - 创建配置文件模板
+- **状态**: 待 Code Review
+
